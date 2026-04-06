@@ -19,4 +19,11 @@ public class AppTest {
     void multiply_withNegative_shouldWork() {
         assertEquals(-15, App.multiply(-3, 5));
     }
+
+    @Test
+    void multiply_withNegative_shouldWork() {
+        assertEquals(-20, App.multiply(-4,5));
+    }
 }
+
+// did junit testing on multiplication app and added another negative test and comment
